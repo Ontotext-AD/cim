@@ -197,19 +197,8 @@ a:hover {
   pointer-events: none;
 }
 
-.hero-lines {
-  position: absolute;
-  right: -8%;
-  top: 12%;
-  width: min(46vw, 520px);
-  height: 320px;
-  pointer-events: none;
-  opacity: 0.85;
-}
-
 .hero-content {
   position: relative;
-  max-width: 40rem;
 }
 
 .hero-logo {
@@ -237,7 +226,7 @@ a:hover {
   margin: 1.25rem 0 0;
   font-size: 1.12rem;
   color: rgba(255, 255, 255, 0.86);
-  max-width: 36rem;
+  max-width: 46rem;
 }
 
 .hero-actions {
@@ -316,8 +305,8 @@ a:hover {
 
 .section-head {
   display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 1.1rem 1.4rem;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
   margin-bottom: 1.75rem;
   align-items: end;
 }
@@ -338,9 +327,25 @@ a:hover {
 }
 
 .section-head p {
-  grid-column: 2;
   margin: 0;
   max-width: 46rem;
+}
+
+/* Hang the index in the left margin when there is room, so headings align with the wrap edge */
+@media (min-width: 1240px) {
+  .section-head {
+    gap: 1.1rem;
+  }
+
+  .idx,
+  .section-head h2 {
+    grid-area: 1 / 1;
+  }
+
+  .idx {
+    justify-self: start;
+    transform: translateX(calc(-100% - 1.4rem));
+  }
 }
 
 .tools {
@@ -533,18 +538,6 @@ a:hover {
 
   .hero {
     padding: 3.2rem 0 3.6rem;
-  }
-
-  .hero-lines {
-    opacity: 0.35;
-  }
-
-  .section-head {
-    grid-template-columns: 1fr;
-  }
-
-  .section-head p {
-    grid-column: 1;
   }
 }
 
