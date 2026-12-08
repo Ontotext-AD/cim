@@ -144,6 +144,21 @@ a:hover {
   color: var(--pink-dark);
 }
 
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-logo img {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+
+.nav-logo:hover img {
+  opacity: 0.8;
+}
+
 .menu-toggle {
   display: none;
   background: var(--navi);
@@ -197,23 +212,12 @@ a:hover {
   max-width: 40rem;
 }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--lilac);
-  margin: 0 0 1rem;
-}
-
-.eyebrow::before {
-  content: "";
-  width: 2rem;
-  height: 2px;
-  background: linear-gradient(90deg, var(--blue), var(--pink));
+.hero-logo {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 1.25rem;
 }
 
 .hero h1 {
