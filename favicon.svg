@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="CIM">
+  <title>CIM</title>
+  <rect width="32" height="32" rx="7" fill="#220F60"/>
+  <!-- C -->
+  <path d="M13.4 9.1C11.85 7.7 10.05 6.9 8 6.9 4.55 6.9 2.2 9.7 2.2 16s2.35 9.1 5.8 9.1c2.05 0 3.85-.8 5.4-2.2"
+        fill="none" stroke="#001FFF" stroke-width="3.1" stroke-linecap="round"/>
+  <!-- I -->
+  <rect x="14.3" y="7.1" width="3.5" height="17.8" rx="1.5" fill="#DF367C"/>
+  <!-- M -->
+  <path d="M19.4 24.9V7.1L24.15 16.35 28.9 7.1v17.8"
+        fill="none" stroke="#001FFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

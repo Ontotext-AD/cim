@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CIM — ENTSO-E Common Information Model data</title>
+    <meta
+      name="description"
+      content="ENTSO-E CIM knowledge graphs on Graphwise GraphDB, plus CIMON chat, daily SHACL validation, and model operations."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="favicon-180.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img src="favicon.svg" width="36" height="36" alt="" />
+          <span>CIM <em>data</em></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav id="site-nav" class="nav" aria-label="Primary">
+          <a href="#chat">Chat</a>
+          <a href="#validate">Validate</a>
+          <a href="#modelops">ModelOps</a>
+          <a href="#graphdb">GraphDB</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <svg class="hero-lines" viewBox="0 0 520 320" fill="none" aria-hidden="true">
+          <path d="M20 260 L140 140 L220 180 L340 60 L500 120" stroke="#001FFF" stroke-width="2.2" />
+          <path d="M40 80 L160 200 L280 120 L400 240 L510 180" stroke="#DF367C" stroke-width="2.2" />
+          <circle cx="140" cy="140" r="7" fill="#001FFF" />
+          <circle cx="220" cy="180" r="7" fill="#DF367C" />
+          <circle cx="340" cy="60" r="7" fill="#001FFF" />
+          <circle cx="160" cy="200" r="7" fill="#DF367C" />
+          <circle cx="280" cy="120" r="7" fill="#001FFF" />
+        </svg>
+        <div class="wrap hero-content">
+          <p class="eyebrow">ENTSO-E · Graphwise</p>
+          <h1>CIM <span class="accent">data</span></h1>
+          <p class="lede">
+            Common Information Model knowledge graphs for electrical grids:
+            shared names, attributes, and relationships so operators and tools
+            can exchange models without custom translation. Hosted on Graphwise
+            GraphDB, with chat, daily validation, and model history.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://cim.ontotext.com/chat" target="_blank" rel="noopener noreferrer">Ask CIMON</a>
+            <a class="btn btn-ghost" href="#graphdb">Browse GraphDB repositories</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="apps">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="idx">01</span>
+            <h2>Query, validate, evolve</h2>
+            <p>
+              Applications on the same CIM host: natural-language chat, a daily
+              SHACL validation dashboard, and a view of how a sample grid moves
+              from a FullModel through DifferenceModels.
+            </p>
+          </div>
+
+          <div class="grid grid-one" style="gap: 1.5rem">
+            <article class="card wide" id="chat">
+              <a class="card-shot" href="https://cim.ontotext.com/chat" target="_blank" rel="noopener noreferrer">
+                <img
+                  src="images/cimon-chat.png"
+                  alt="Starting page of CIMON, the CIM chatbot"
+                  width="1280"
+                  height="720"
+                />
+              </a>
+              <div class="card-body">
+                <p class="kicker">Chat</p>
+                <h3>CIMON</h3>
+                <p>
+                  A chatbot from Talk2PowerSystem. Talk2PowerSystem is an R&amp;D
+                  project by Norwegian TSO Statnett and Graphwise that lets
+                  engineers query electrical grid data in natural language
+                  instead of writing graph queries. It translates questions into
+                  SPARQL against CIM knowledge graphs (IEC 61970, 61968, and
+                  62325).
+                </p>
+                <div class="card-actions">
+                  <a class="btn btn-solid" href="https://cim.ontotext.com/chat" target="_blank" rel="noopener noreferrer"
+                    >Open CIMON</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card wide" id="validate">
+              <a class="card-shot" href="https://cim.ontotext.com/validate" target="_blank" rel="noopener noreferrer">
+                <img
+                  src="images/cim-validate.png"
+                  alt="Starting page of the cim-validate dashboard"
+                  width="1280"
+                  height="720"
+                />
+              </a>
+              <div class="card-body">
+                <p class="kicker">CI / CD</p>
+                <h3>cim-validate</h3>
+                <p>
+                  Dashboard of the latest validation results for several grid
+                  datasets against CIM/CGMES and NCP application profiles defined
+                  in SHACL. Runs daily.
+                </p>
+                <div class="card-actions">
+                  <a class="btn btn-solid" href="https://cim.ontotext.com/validate" target="_blank" rel="noopener noreferrer"
+                    >Open cim-validate</a
+                  >
+                  <a
+                    class="btn btn-text"
+                    href="https://github.com/Ontotext-AD/cim-validate"
+                    target="_blank" rel="noopener noreferrer"
+                    >Source</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card wide" id="modelops">
+              <a class="card-shot" href="https://cim.ontotext.com/modelops" target="_blank" rel="noopener noreferrer">
+                <img
+                  src="images/cim-modelops.png"
+                  alt="Starting page of cim-modelops"
+                  width="1280"
+                  height="720"
+                />
+              </a>
+              <div class="card-body">
+                <p class="kicker">Model operations</p>
+                <h3>cim-modelops</h3>
+                <p>
+                  Shows how a sample grid dataset evolves from a FullModel
+                  through DifferenceModels, using history stored in
+                  <code>cim-history</code>.
+                </p>
+                <div class="card-actions">
+                  <a class="btn btn-solid" href="https://cim.ontotext.com/modelops" target="_blank" rel="noopener noreferrer"
+                    >Open cim-modelops</a
+                  >
+                  <a
+                    class="btn btn-text"
+                    href="https://github.com/Ontotext-AD/cim-modelops"
+                    target="_blank" rel="noopener noreferrer"
+                    >Source</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tools" id="graphdb">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="idx">02</span>
+            <h2>GraphDB repositories</h2>
+            <p>
+              CIM-related RDF stores on
+              <a href="https://cim.ontotext.com/graphdb/" target="_blank" rel="noopener noreferrer">cim.ontotext.com/graphdb</a>.
+              Each card opens the GraphDB workbench for that repository.
+            </p>
+          </div>
+          <div class="grid">
+            <article class="card card-plain">
+              <div class="card-body">
+                <p class="kicker">GraphDB · relicapgrid</p>
+                <h3>ReliCapGrid</h3>
+                <p>
+                  An open-source, synthetic grid test model maintained by ENTSO-E
+                  under the CC-BY-SA-4.0 license for testing and interoperability
+                  using CGMES and Network Code Common Information Model (CIM)
+                  profiles.
+                </p>
+                <p class="meta">Repository id <code>relicapgrid</code></p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-solid"
+                    href="https://cim.ontotext.com/graphdb/?repositoryId=relicapgrid"
+                    target="_blank" rel="noopener noreferrer"
+                    >Open in GraphDB</a
+                  >
+                  <a class="btn btn-text" href="https://github.com/entsoe/relicapgrid/" target="_blank" rel="noopener noreferrer"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-plain">
+              <div class="card-body">
+                <p class="kicker">GraphDB · realgrid10</p>
+                <h3>RealGrid10</h3>
+                <p>
+                  One of ENTSO-E’s CGMES Conformity Assessment Scheme (CAS) test
+                  configurations: a large, realistic synthetic transmission model.
+                </p>
+                <p class="meta">Repository id <code>realgrid10</code></p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-solid"
+                    href="https://cim.ontotext.com/graphdb/?repositoryId=realgrid10"
+                    target="_blank" rel="noopener noreferrer"
+                    >Open in GraphDB</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-plain">
+              <div class="card-body">
+                <p class="kicker">GraphDB · cim</p>
+                <h3>CIM vocabulary</h3>
+                <p>
+                  The Common Information Model in triples form: an IEC standard
+                  data model that defines shared names, attributes, and
+                  relationships for electrical grids so different tools and
+                  operators can exchange models without custom translation
+                  (IEC 61970, 61968, and 62325).
+                </p>
+                <p class="meta">Repository id <code>cim</code></p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-solid"
+                    href="https://cim.ontotext.com/graphdb/?repositoryId=cim"
+                    target="_blank" rel="noopener noreferrer"
+                    >Open in GraphDB</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-plain">
+              <div class="card-body">
+                <p class="kicker">GraphDB · cim-history</p>
+                <h3>CIM history</h3>
+                <p>
+                  Insertions and deletions of triples that represent changes in a
+                  sample grid model over time. This store serves
+                  <a href="#modelops">cim-modelops</a>.
+                </p>
+                <p class="meta">Repository id <code>cim-history</code></p>
+                <div class="card-actions">
+                  <a
+                    class="btn btn-solid"
+                    href="https://cim.ontotext.com/graphdb/?repositoryId=cim-history"
+                    target="_blank" rel="noopener noreferrer"
+                    >Open in GraphDB</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          <strong>CIM data</strong> · ENTSO-E Common Information Model projects
+          hosted by Graphwise / Ontotext
+        </p>
+        <p>
+          <a href="https://github.com/Ontotext-AD/cim">GitHub</a>
+          ·
+          <a href="https://graphwise.ai/">Graphwise</a>
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
